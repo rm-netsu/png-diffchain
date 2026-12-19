@@ -1,0 +1,8 @@
+.zig-cache
+zig-pkg
+zig-out
+*.png
+
+testdata/args
+testdata/expected
+testdata/png

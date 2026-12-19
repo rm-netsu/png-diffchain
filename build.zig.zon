@@ -1,0 +1,17 @@
+.{
+    .name = .png_diffchain,
+    .version = "0.1.0",
+    .fingerprint = 0xcad3ca19da0be796,
+    .minimum_zig_version = "0.16.0",
+    .dependencies = .{
+        .png = .{
+            .url = "git+https://github.com/rm-netsu/zig-png#083f07f62fcfb96b9f321e4fb0861019c9ec8036",
+            .hash = "png-0.2.0-s41o5gNUAgAJTw_Un9rAGGeS8TuAzrVJqEQhOMkt6lX7",
+        },
+    },
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+    },
+}

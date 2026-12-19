@@ -1,0 +1,12 @@
+usage: png-diffchain [--strict] <file1.png> [file2.png ...]
+
+Builds the most storage-efficient causal chain of per-pixel diffs over a
+series of PNG files. file1 is the root (stored raw); every other file is
+stored as a diff against the best earlier file. Prints a JSON report to
+stdout and nothing else.
+
+Options:
+  --strict    Require the whole series to share one image size and one
+              pixel format; mismatch fails with exit code 1 instead of
+              producing a warning.
+  -h, --help  Show this help.
